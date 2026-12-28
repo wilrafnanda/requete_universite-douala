@@ -1,0 +1,5 @@
+matricule,last_name,first_name,birth_date,department_code,program_name,academic_year
+2026INFO101,Diallo,Aminata,2005-03-14,DEPT-INFO,Licence Informatique,2025-2026
+2026INFO102,Moreau,Julien,2004-11-02,DEPT-INFO,Master Génie Logiciel,2025-2026
+2026MATH101,Benali,Youssef,2005-07-21,DEPT-MATH,Licence Mathématiques,2025-2026
+2026PHYS101,Laurent,Claire,2004-01-09,DEPT-PHYS,Licence Physique,2025-2026
